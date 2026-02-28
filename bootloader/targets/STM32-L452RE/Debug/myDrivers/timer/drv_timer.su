@@ -1,0 +1,3 @@
+../myDrivers/timer/drv_timer.c:14:6:ResetTimer	16	static
+../myDrivers/timer/drv_timer.c:22:10:GetTime	16	static
+../myDrivers/timer/drv_timer.c:27:6:HAL_IncTick	4	static

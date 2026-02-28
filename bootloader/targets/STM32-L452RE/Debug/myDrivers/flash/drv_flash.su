@@ -1,0 +1,3 @@
+../myDrivers/flash/drv_flash.c:8:19:flash_erase	48	static
+../myDrivers/flash/drv_flash.c:43:19:flash_programAndVerify	72	static
+../myDrivers/flash/drv_flash.c:99:6:flash_read	24	static
